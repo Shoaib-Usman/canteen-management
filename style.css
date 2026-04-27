@@ -1,0 +1,184 @@
+
+:root {
+  --bg: #121212;
+  --surface: #1E1E1E;
+  --surface-2: #2A2A2A;
+  --text: #EDEDED;
+  --text-muted: #9CA3AF;
+  --accent: #BB86FC;
+  --danger: #CF6679;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+header {
+  text-align: center;
+  font-size: 35px;
+  background-color: var(--bg);
+  color: var(--accent);
+  padding: 20px 0;
+}
+
+
+main {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+  gap: 30px;
+}
+
+
+#main-container {
+  background-color: var(--surface);
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 1100px;
+  flex-wrap: wrap;
+}
+
+
+#menu-list-cont,
+#bill-cont {
+  flex: 1;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+h2 {
+  font-size: 22px;
+}
+
+
+.itemprice,
+.billprice {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  color: var(--text-muted);
+}
+
+
+ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+
+li {
+  background-color: var(--surface-2);
+  padding: 12px 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+#price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+
+.add-but {
+  background-color: var(--accent);
+  color: var(--text);
+  padding: 7px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.add-but:hover {
+  transform: scale(1.05);
+}
+
+
+.dlt-but {
+  background: linear-gradient(135deg, #FF416C, #FF4B2B);
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dlt-but:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.1);
+}
+
+
+#total-cont {
+  width: 100%;
+  max-width: 1100px;
+  background-color: var(--surface);
+  padding: 20px 30px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 22px;
+}
+
+
+@media (max-width: 900px) {
+  header {
+    font-size: 28px;
+  }
+
+  #main-container {
+    flex-direction: column;
+    padding: 30px;
+  }
+}
+
+
+@media (max-width: 600px) {
+  header {
+    font-size: 22px;
+  }
+
+  #main-container {
+    padding: 20px;
+    gap: 25px;
+  }
+
+  ul {
+    font-size: 15px;
+  }
+
+  .add-but,
+  .dlt-but {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  #total-cont {
+    font-size: 18px;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
